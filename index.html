@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الهدى والبيان</title>
+<meta name="claude:search" content="الهدى والبيان في معرفة أسرار القرآن: مسابقة قرآنية تفاعلية بعشرين قسمًا وتسعة عشر نمطًا من الأسئلة مثل صح أم خطأ وأكمل الآية والتوصيل وعجلة المفاجآت وصندوق الأسرار. واجهة إسلامية بزخارف هندسية زمردية وذهبية مع إعدادات للخطوط والألوان والسطوع والتكبير ولوحة تحكم لتعديل الأقسام والأسئلة. يشبه تطبيقات المسابقات الدينية وبنوك أسئلة علوم القرآن.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="fbase" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Amiri+Quran&family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Reem+Kufi:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+<header class="top">
+  <a class="brand" href="#home" aria-label="الرئيسية">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg>
+    <span>الهدى والبيان</span>
+  </a>
+  <nav class="nav">
+    <a href="#home" data-nav="home">الرئيسية</a>
+    <a href="#play-setup" data-nav="play-setup">المسابقة</a>
+    <a href="#admin" data-nav="admin">لوحة التحكم</a>
+    <button class="ibtn" id="openPrefs" aria-label="إعدادات العرض" title="الضوء والألوان والخطوط">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="view"><p class="loading">جارٍ تحميل الهدى والبيان…</p></main>
+
+<footer class="foot">
+  <p>النص القرآني بالرسم العثماني من مشروع تنزيل · التلاوات بصوت الشيخ مشاري العفاسي · المعلومات موثقة بمصادرها في كل سؤال.</p>
+</footer>
+</div>
+
+<aside id="prefs" class="drawer" aria-hidden="true" aria-label="إعدادات العرض"></aside>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
